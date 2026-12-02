@@ -2,6 +2,8 @@
 
 Jogo de adivinhar a senha (React + Flask + Postgres) rodando com Docker Compose, com NGINX na frente e 3 réplicas do backend.
 
+Trabalho prático da Unidade 1 (Docker) da pós-graduação.
+
 ## Repositório
 
 https://github.com/regianenogueira/trabalho-docker-guess-game
@@ -95,7 +97,7 @@ Antes: `postgres:16`, 5 containers. Depois de editar o `.env` e rodar `pull` + `
 - Se eu reduzo as réplicas (`--scale backend=2`) sem reiniciar o web, o NGINX pode continuar mandando para o IP antigo. No meu teste isso **não** deu 502 (12 requisições, todas 200), mas a causa existe: o NGINX só resolve o nome uma vez. Mitigação: `docker compose restart web`.
 - O backend não reconecta quando o banco cai ou é recriado. Depois disso `/create` devolve 500 até reiniciar o backend (`docker compose restart backend`). Aconteceu no teste 3 de falhas e de novo ao recriar o db na atualização.
 - Trocar a versão major do Postgres (16 para 17) exige dump e restore, porque o formato dos dados muda.
-- A senha fica em texto no `.env` (só para laboratório).
+- A senha fica em texto no `.env` (só para este trabalho da pós).
 - Existe um NGINX só, então ele é um ponto único de falha.
 
 ## Referências
