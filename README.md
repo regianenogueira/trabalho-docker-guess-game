@@ -2,6 +2,10 @@
 
 Jogo de adivinhar a senha (React + Flask + Postgres) rodando com Docker Compose, com NGINX na frente e 3 réplicas do backend.
 
+## Repositório
+
+https://github.com/regianenogueira/trabalho-docker-guess-game
+
 ## URL de acesso
 
 http://localhost:8080
@@ -25,7 +29,7 @@ Navegador -> web (NGINX + React, porta 8080)
 
 Usei Docker 29.10.0 e Docker Compose v5.8.0 (comando `docker compose`), no WSL2.
 
-    git clone https://github.com/SEU_USUARIO/trabalho-docker-guess-game.git
+    git clone https://github.com/regianenogueira/trabalho-docker-guess-game.git
     cd trabalho-docker-guess-game
     docker compose up -d --build
     # abrir http://localhost:8080
